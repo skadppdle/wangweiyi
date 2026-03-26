@@ -1,0 +1,44 @@
+/* 页面背景颜色 */
+body {
+    background-color: #f5f5f5;
+    font-family: "Microsoft Yahei", sans-serif;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* 标题样式 */
+h1 {
+    color: #333;
+    font-size: 28px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+h3 {
+    color: #555;
+    font-size: 20px;
+    margin-top: 30px;
+}
+
+/* 自我介绍样式：蓝色、16px、宋体、加粗 */
+.intro {
+    color: blue;
+    font-size: 16px;
+    font-family: "SimSun", serif;
+    font-weight: bold;
+    line-height: 1.6;
+}
+
+/* 无序列表样式 */
+ul {
+    list-style-type: square;
+    padding-left: 20px;
+    color: #666;
+}
+
+/* 图片边框（补充要求） */
+img {
+    border: 2px solid #ddd;
+    padding: 3px;
+}
